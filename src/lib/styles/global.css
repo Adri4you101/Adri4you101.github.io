@@ -1,0 +1,50 @@
+:root {
+	--bg: #000;
+	--fg: #f5f5f7;
+	--muted: #8e8e93;
+	--line: #48484c;
+	color-scheme: dark;
+}
+:root[data-theme='light'] {
+	--bg: #fff;
+	--fg: #111;
+	--muted: #6b6b70;
+	--line: #c9c9ce;
+	color-scheme: light;
+}
+
+*,
+::before,
+::after {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--fg);
+	font: 400 1rem/1.6 'Inter Variable', system-ui, sans-serif;
+	letter-spacing: -0.011em;
+	-webkit-font-smoothing: antialiased;
+}
+h1,
+p,
+ul {
+	margin: 0;
+	padding: 0;
+	font: inherit;
+	list-style: none;
+}
+a {
+	color: inherit;
+}
+main a {
+	text-decoration: underline 1px var(--line);
+	text-underline-offset: 5px;
+}
+main a:hover {
+	text-decoration-color: currentColor;
+}
+:focus-visible {
+	outline: 2px solid var(--fg);
+	outline-offset: 3px;
+}

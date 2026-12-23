@@ -14,6 +14,8 @@ export default defineConfig({
 			// Static site: every page is prerendered at build time and served by GitHub Pages.
 			adapter: adapter({ strict: true }),
 
+			paths: { origin: 'https://adri4you101.github.io' },
+
 			// Prerendered pages get the CSP as a <meta> tag, with hashes for SvelteKit's inline scripts.
 			csp: {
 				mode: 'hash',

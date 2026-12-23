@@ -1,4 +1,6 @@
 <script lang="ts">
+	import '@fontsource-variable/inter/wght.css';
+	import '#lib/styles/global.css';
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
 

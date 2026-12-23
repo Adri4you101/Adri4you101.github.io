@@ -14,3 +14,10 @@ export function detectLang(preferred: readonly string[]): Lang {
 	}
 	return defaultLang;
 }
+
+/** URL segment of the projects page in each language. */
+export const projectsSegment: Record<Lang, string> = { es: 'proyectos', en: 'projects' };
+
+export const homePath = (lang: Lang) => `/${lang}/`;
+export const projectsPath = (lang: Lang) => `/${lang}/${projectsSegment[lang]}/`;
+export const otherLang = (lang: Lang): Lang => (lang === 'es' ? 'en' : 'es');

@@ -1,6 +1,6 @@
 # adri4you101.github.io
 
-Portfolio personal de Adrián Fernández. SvelteKit 3 + Svelte 5, generado como sitio estático y publicado en GitHub Pages.
+Web personal de Adrián Fernández. SvelteKit 3 + Svelte 5, generado como sitio estático y publicado en GitHub Pages.
 
 ## Desarrollo
 
@@ -9,28 +9,36 @@ npm ci
 npm run dev       # servidor local
 npm run check     # tipos
 npm run build     # genera ./build
+npm test          # comprueba ./build (ejecutar después de build)
 npm run preview   # sirve ./build
 ```
+
+## Añadir un proyecto
+
+Añade una línea a `projects` en `src/lib/content/index.ts`. Los textos en español e inglés están en ese mismo archivo.
 
 ## Estructura
 
 ```
 src/
-  routes/            solo composición de páginas
-    +page.svelte     redirige a /es/ o /en/ según el navegador
-    [lang]/          la página del portfolio en cada idioma
+  routes/
+    +page.svelte       redirige a /es/ o /en/ según el navegador
+    [lang]/            cabecera, pie y portada
+      [section]/       lista de proyectos (/es/proyectos/, /en/projects/)
   lib/
-    i18n/            idiomas soportados y detección
-    content/         todos los textos y datos (es/en)
-    components/      sections/ (Hero, Experience…) y ui/ (Button, ThemeToggle…)
-    actions/         comportamiento reutilizable (reveal, tilt)
-    styles/          tokens.css y global.css
-  hooks.server.ts    pone <html lang> en cada página al generarla
+    content/           textos, enlaces y proyectos
+    i18n/              idiomas y rutas
+    components/        PixelIcon, ThemeToggle y las rejillas de los iconos
+    styles/            colores y estilos globales
+  hooks.server.ts      pone <html lang> en cada página al generarla
+static/theme.js        aplica el tema guardado antes de pintar la página
+test/                  comprobaciones sobre la web generada
+docs/superpowers/      diseño y plan
 ```
 
 ## Seguridad
 
 - Sitio 100% estático: sin backend ni API keys. Todo lo que hay en el bundle es público, así que nunca se usan secretos en variables `PUBLIC_`/`VITE_`.
 - CSP estricta en `vite.config.ts` (hashes para los scripts en línea, `object-src 'none'`, `form-action 'none'`). Cualquier recurso externo nuevo se añade de forma explícita.
-- CI (`.github/workflows/deploy.yml`): gitleaks, `npm audit --audit-level=high`, `svelte-check` y build antes de publicar. Actions fijadas por SHA y con permisos mínimos.
+- CI (`.github/workflows/deploy.yml`): gitleaks, `npm audit --audit-level=high`, `svelte-check`, build y pruebas antes de publicar. Actions fijadas por SHA y con permisos mínimos.
 - Dependabot actualiza npm y Actions cada semana.
