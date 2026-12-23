@@ -13,7 +13,7 @@ Un sitio propio, sencillo y reconocible, donde Adrián va dejando los proyectos 
 **Portada**
 - Arriba: el nombre y un enlace a "proyectos".
 - Titular en dos tonos: "Hola, soy Adrián. / Hago software."
-- Una frase y dos enlaces: GitHub y LinkedIn.
+- Una frase y tres enlaces: GitHub, LinkedIn y email.
 - Pie: año, cambio de idioma y cambio de tema.
 
 **Proyectos**
@@ -24,7 +24,7 @@ Un sitio propio, sencillo y reconocible, donde Adrián va dejando los proyectos 
 - Negro puro por defecto, con versión clara. Solo blanco, negro y grises.
 - Letra Inter. Titular grande y compacto; todo lo demás, a un mismo tamaño salvo el pie.
 - Una columna estrecha con mucho aire.
-- Iconos pixelados propios de 12x12 a 24 px: GitHub, LinkedIn, sol, luna y una "A" para la pestaña.
+- Iconos pixelados propios de 12x12 a 24 px: GitHub, LinkedIn, email, sol, luna y una "A" para la pestaña.
 - Sin animaciones. Los enlaces solo cambian el subrayado al señalarlos.
 
 ## Enfoques considerados
@@ -44,4 +44,4 @@ Un sitio propio, sencillo y reconocible, donde Adrián va dejando los proyectos 
 ## Fuera de esta versión
 - Foto: cuando haya una que le guste. Idea guardada: pixelada en blanco y negro, nítida al señalarla.
 - Páginas personales, blog y mapa de Extremadura.
-- Ni el teléfono ni el email se publican.
+- El teléfono no se publica. El email de contacto es `adriandeveloper101@gmail.com`; ningún otro.

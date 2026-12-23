@@ -4,7 +4,8 @@ export const name = 'Adrián Fernández';
 
 export const links = [
 	{ icon: 'github', label: 'github', url: 'https://github.com/Adri4you101' },
-	{ icon: 'linkedin', label: 'linkedin', url: 'https://www.linkedin.com/in/adrian-fernandez-ramos' }
+	{ icon: 'linkedin', label: 'linkedin', url: 'https://www.linkedin.com/in/adrian-fernandez-ramos' },
+	{ icon: 'email', label: 'email', url: 'mailto:adriandeveloper101@gmail.com' }
 ] as const;
 
 type Project = { name: string; year: number; url: string };

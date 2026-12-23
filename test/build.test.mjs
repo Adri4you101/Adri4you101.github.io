@@ -25,6 +25,7 @@ test('home greets and links to the profiles', () => {
 	for (const lang of ['es', 'en']) {
 		assert.match(page(lang), /href="https:\/\/github\.com\/Adri4you101"/);
 		assert.match(page(lang), /href="https:\/\/www\.linkedin\.com\/in\/adrian-fernandez-ramos"/);
+		assert.match(page(lang), /href="mailto:adriandeveloper101@gmail\.com"/);
 	}
 });
 
@@ -49,11 +50,13 @@ test('projects are listed', () => {
 	assert.match(page('en/projects'), /Football Result Predictor/);
 });
 
-test('no contact details and nothing loaded from other sites', () => {
+test('no other contact details and nothing loaded from other sites', () => {
 	const files = readdirSync('build', { recursive: true }).filter((f) => /\.(html|js|css|json)$/.test(f));
 	for (const file of files) {
 		const text = readFileSync(join('build', file), 'utf8');
-		assert.doesNotMatch(text, /mailto:|tel:\+?\d|[\w.]+@gmail\.com|\+\(?34\)?[ -]?\d{3}/i, file);
+		const emails = text.match(/[\w.%+-]+@[\w-]+(\.[\w-]+)*\.[a-z]{2,}/gi) ?? [];
+		assert.deepEqual(emails.filter((email) => email !== 'adriandeveloper101@gmail.com'), [], file);
+		assert.doesNotMatch(text, /tel:\+?\d|\+\(?34\)?[ -]?\d{3}/i, file);
 		assert.doesNotMatch(text, /fonts\.(googleapis|gstatic)\.com/, file);
 	}
 	for (const path of Object.keys(pages)) {

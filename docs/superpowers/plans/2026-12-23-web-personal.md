@@ -5,7 +5,7 @@
 **Ejecución:** directa, en una sesión. Sin commits ni publicación hasta que Adrián lo diga.
 
 ## Límites
-- Sin email ni teléfono en ninguna página. Sin peticiones a otros dominios. Sin animaciones.
+- Sin teléfono en ninguna página; el único email es `adriandeveloper101@gmail.com`. Sin peticiones a otros dominios. Sin animaciones.
 - CSP actual intacta. Única dependencia nueva: `@fontsource-variable/inter`.
 
 ## Qué podría fallar
