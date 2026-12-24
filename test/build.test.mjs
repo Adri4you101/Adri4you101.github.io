@@ -29,6 +29,11 @@ test('home greets and links to the profiles', () => {
 	}
 });
 
+test('the moon flight is only on the home page and hidden from screen readers', () => {
+	for (const lang of ['es', 'en']) assert.match(page(lang), /aria-hidden="true"[^>]*><canvas/);
+	for (const path of ['es/proyectos', 'en/projects']) assert.doesNotMatch(page(path), /<canvas/);
+});
+
 test('the language switch keeps you on the same page', () => {
 	assert.match(page('es'), /href="\/en\/"/);
 	assert.match(page('es/proyectos'), /href="\/en\/projects\/"/);

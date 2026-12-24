@@ -1,4 +1,5 @@
 <script lang="ts">
+	import MoonFlight from '#lib/components/MoonFlight.svelte';
 	import PixelIcon from '#lib/components/PixelIcon.svelte';
 	import { links, name, texts } from '#lib/content/index.js';
 	import type { PageProps } from './$types';
@@ -19,6 +20,7 @@
 		<li><a href={link.url}><PixelIcon name={link.icon} /><span>{link.label}</span></a></li>
 	{/each}
 </ul>
+<MoonFlight />
 
 <style>
 	h1 {

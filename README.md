@@ -28,11 +28,12 @@ src/
   lib/
     content/           textos, enlaces y proyectos
     i18n/              idiomas y rutas
-    components/        PixelIcon, ThemeToggle y las rejillas de los iconos
+    components/        PixelIcon, ThemeToggle, MoonFlight y las rejillas de los iconos
+    flight/            vuelo a la luna: route.ts (recorrido) y draw.ts (dibujo)
     styles/            colores y estilos globales
   hooks.server.ts      pone <html lang> en cada página al generarla
 static/theme.js        aplica el tema guardado antes de pintar la página
-test/                  comprobaciones sobre la web generada
+test/                  comprobaciones del vuelo y de la web generada
 docs/superpowers/      diseño y plan
 ```
 

@@ -25,7 +25,7 @@ Un sitio propio, sencillo y reconocible, donde Adrián va dejando los proyectos 
 - Letra Inter. Titular grande y compacto; todo lo demás, a un mismo tamaño salvo el pie.
 - Una columna estrecha con mucho aire.
 - Iconos pixelados propios de 12x12 a 24 px: GitHub, LinkedIn, email, sol, luna y una "A" para la pestaña.
-- Sin animaciones. Los enlaces solo cambian el subrayado al señalarlos.
+- Una sola animación (24-12-2026, aprobada): en la portada, un cohete pixelado en grises vuela a la luna y se posa. Dura unos 8 s, una vez por carga, y nunca pasa sobre el texto. Con las animaciones desactivadas sale ya posado. Los enlaces solo cambian el subrayado al señalarlos.
 
 ## Enfoques considerados
 1. **Página mínima y lista de proyectos aparte (elegido).** Es lo más sencillo y crece sin rediseñar.
